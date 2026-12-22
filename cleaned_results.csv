@@ -1,0 +1,7 @@
+seed,init,loss,clean_test_acc
+0,scratch,cross_entropy,72.25
+0,pretrained,cross_entropy,78.36
+1,scratch,cross_entropy,72.22
+1,pretrained,cross_entropy,78.37
+2,scratch,cross_entropy,71.91
+2,pretrained,cross_entropy,77.97

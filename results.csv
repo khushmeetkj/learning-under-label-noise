@@ -1,0 +1,13 @@
+seed,init,loss,clean_test_acc
+0,scratch,cross_entropy,69.36
+0,scratch,robust_gce,68.73
+0,pretrained,cross_entropy,78.53
+0,pretrained,robust_gce,78.4
+1,scratch,cross_entropy,69.22
+1,scratch,robust_gce,67.5
+1,pretrained,cross_entropy,78.15
+1,pretrained,robust_gce,78.69
+2,scratch,cross_entropy,69.49
+2,scratch,robust_gce,68.72
+2,pretrained,cross_entropy,78.53
+2,pretrained,robust_gce,79.17
